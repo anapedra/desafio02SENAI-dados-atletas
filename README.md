@@ -42,7 +42,6 @@ Para rodar este projeto, você precisa ter o **Node.js** instalado em sua máqui
     ```
 
 ### Exemplo de Saída
-
 Nome: Cesar Abascal
 Idade: 30
 Peso: 80
